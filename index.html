@@ -4,6 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Dr. Muritala Ogunsiji — Economist</title>
+<meta name="description" content="Dr. Muritala O. Ogunsiji, Lecturer in Economics at Fountain University, Nigeria. Research in public, health and urban economics.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
@@ -72,6 +73,7 @@
     display: grid;
     grid-template-columns: 1fr 1fr;
     padding-top: 60px;
+    padding-bottom: 0;
     position: relative;
     overflow: hidden;
   }
@@ -290,6 +292,12 @@
   .wp-item:hover { background: var(--surface); }
   .wp-icon { color: var(--amber); font-size: 1.1rem; margin-top: 0.1rem; flex-shrink: 0; }
   .wp-title { font-size: 0.95rem; color: var(--ink-soft); line-height: 1.5; }
+  .wp-meta { display: block; font-size: 0.8rem; color: var(--muted); }
+  .wp-badge { color: var(--teal); font-weight: 500; }
+  .paper-link { display: inline-block; font-size: 0.78rem; color: var(--teal); text-decoration: underline; text-underline-offset: 2px; }
+  .paper-card .paper-link { margin-top: 0.5rem; }
+  .paper-link:hover { color: var(--amber); }
+  .course-level { font-size: 0.7rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); margin: 0.9rem 0 0.2rem; font-weight: 400; }
 
   /* ─── TEACHING ─── */
   #teaching { background: var(--white); }
@@ -334,7 +342,9 @@
   #awards { background: var(--navy); }
   #awards h2 { color: var(--white); }
   #awards .section-label { color: var(--amber-light); }
-  .awards-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: rgba(255,255,255,0.08); }
+  .awards-grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 1px; background: rgba(255,255,255,0.08); }
+  .award-item { grid-column: span 2; }
+  .award-item:nth-child(n+4) { grid-column: span 3; }
   .award-item {
     background: var(--ink);
     padding: 2rem 1.5rem;
@@ -415,10 +425,20 @@
     .hero-left { padding: 3rem 2rem; }
     .about-grid, .research-layout, .teaching-grid,
     .awards-grid, .service-cols, .contact-layout { grid-template-columns: 1fr; }
+    .award-item, .award-item:nth-child(n+4) { grid-column: auto; }
     .container { padding: 0 1.5rem; }
     section { padding: 4rem 0; }
     .hero-stats { grid-template-columns: repeat(4, 1fr); }
     .verification-banner { padding: 1rem 1.5rem; }
+  }
+  @media (max-width: 700px) {
+    nav { flex-direction: column; justify-content: center; gap: 0.15rem; height: 76px; padding: 0 1rem; }
+    .nav-name { white-space: nowrap; line-height: 1.3; }
+    .nav-links { gap: 0.7rem; }
+    .nav-links a { font-size: 0.68rem; letter-spacing: 0.02em; }
+    .hero { padding-top: 76px; }
+    .hero-right { padding: 3rem 2rem; }
+    .hero-stats { grid-template-columns: 1fr 1fr; }
   }
 </style>
 </head>
@@ -467,12 +487,12 @@
         <div class="stat-label">Peer-reviewed<br>Publications</div>
       </div>
       <div class="stat-item">
-        <div class="stat-num">5</div>
-        <div class="stat-label">Working<br>Papers</div>
+        <div class="stat-num">4</div>
+        <div class="stat-label">Papers Under<br>Review</div>
       </div>
       <div class="stat-item">
-        <div class="stat-num">5+</div>
-        <div class="stat-label">Awards &amp;<br>Scholarships</div>
+        <div class="stat-num">5</div>
+        <div class="stat-label">Awards &amp;<br>Grants</div>
       </div>
       <div class="stat-item">
         <div class="stat-num">10+</div>
@@ -493,9 +513,9 @@
     <div class="about-grid">
       <div class="about-text">
         <p>I am an economist specialising in <strong>Public</strong>, <strong>Health</strong>, and <strong>Urban Economics</strong>. My research uses modern applied econometric methods to evaluate the effects of public policies on crime and health outcomes. A central focus of my work is generating policy-relevant evidence through credible causal inference strategies. I completed my Ph.D. in Economics at Northern Illinois University in August 2026, and I currently work as a lecturer at Fountain University, Osogbo, Nigeria.</p>
-        <p>In addition to my research, I am a dedicated educator with extensive teaching experience across diverse educational settings in both Nigeria and the United States. My experience spans undergraduate instruction in economics as well as nearly a decade of secondary school teaching. These experiences have strengthened my ability to engage students with varying academic backgrounds, learning styles, and career aspirations. I strive to create an inclusive and intellectually stimulating learning environment that promotes critical thinking, analytical reasoning, and lifelong learning.</p>
+        <p>In addition to my research, I am a dedicated educator with extensive teaching experience across diverse educational settings in both Nigeria and the United States. My experience spans undergraduate and master's instruction in economics as well as about seven years of secondary school teaching. These experiences have strengthened my ability to engage students with varying academic backgrounds, learning styles, and career aspirations. I strive to create an inclusive and intellectually stimulating learning environment that promotes critical thinking, analytical reasoning, and lifelong learning.</p>
         <p>Through my research and teaching, I seek to contribute to evidence-based policymaking, advance scholarly understanding of pressing socioeconomic issues, and help students develop the skills necessary to succeed in an increasingly data-driven world.</p>
-        <p>Outside academia, I have been actively involved in Islamic education and community service, including teaching Qur'an and mentoring students in religious studies. These experiences have strengthened my commitment to education, mentorship, and lifelong learning.</p>
+        <p>Outside academia, I have been actively involved in Islamic education and community service, including teaching Qur'an, mentoring students in religious studies, and founding the Noorul-Hudaa Academy &amp; Foundation in 2024. These experiences have strengthened my commitment to education, mentorship, and lifelong learning.</p>
       </div>
       <div class="about-sidebar">
         <div class="info-block">
@@ -503,6 +523,7 @@
           <p>Ph.D. Economics</p>
           <p>Northern Illinois University, USA</p>
           <p style="margin-top:0.3rem;font-size:0.82rem;color:var(--muted);">Degree conferred: August 2026</p>
+          <p style="margin-top:0.3rem;font-size:0.82rem;color:var(--muted);">Dissertation: Three Essays in Public Finance and Urban Economics (Advisor: Jeremy Groves)</p>
         </div>
         <div class="info-block">
           <h4>Other Degrees</h4>
@@ -545,27 +566,31 @@
     <div class="research-layout">
       <div class="paper-card">
         <div class="paper-status status-published">Published · 2024</div>
-        <div class="paper-title">Exchange Rate, External Reserves, and Current Account Balance Nexus in Oil-Dependent Countries</div>
+        <div class="paper-title">Exchange Rate, External Reserves, and Current Account Balance Nexus in Oil-Dependent Countries: A Toda–Yamamoto-based Panel Vector Autoregressive Approach</div>
         <div class="paper-journal">Ilorin Journal of Economic Policy, 11(1), 1–17</div>
         <div class="paper-coauthors">with T. F. Oloko</div>
+        <a class="paper-link" href="https://doi.org/10.4314/ijep.v11i1.1" target="_blank" rel="noopener">doi:10.4314/ijep.v11i1.1 ↗</a>
       </div>
       <div class="paper-card">
         <div class="paper-status status-published">Published · 2021</div>
         <div class="paper-title">Geopolitical Risk and the Return Volatility of Islamic Stocks in Indonesia and Malaysia: A GARCH-MIDAS Approach</div>
         <div class="paper-journal">Asian Economics Letters, 2(3)</div>
         <div class="paper-coauthors">with U. B. Ndako &amp; A. A. Salisu</div>
+        <a class="paper-link" href="https://doi.org/10.46557/001c.24843" target="_blank" rel="noopener">doi:10.46557/001c.24843 ↗</a>
       </div>
       <div class="paper-card">
         <div class="paper-status status-published">Published · 2021</div>
         <div class="paper-title">Econometric Analysis of the Dutch Disease Implication of China–Africa Trade</div>
         <div class="paper-journal">Quarterly Journal of Econometrics Research, 7(1), 13–30</div>
         <div class="paper-coauthors">with T. F. Oloko &amp; M. A. Adeleke</div>
+        <a class="paper-link" href="https://doi.org/10.18488/journal.88.2021.71.13.30" target="_blank" rel="noopener">doi:10.18488/journal.88.2021.71.13.30 ↗</a>
       </div>
       <div class="paper-card">
         <div class="paper-status status-published">Published · 2021</div>
         <div class="paper-title">Twin Deficit Hypothesis and Macroeconomic Fundamentals: New Evidence from Nigeria</div>
         <div class="paper-journal">Quarterly Journal of Econometrics Research, 7(1), 1–12</div>
         <div class="paper-coauthors">with T. O. Ayinde &amp; K. O. Ibikunle</div>
+        <a class="paper-link" href="https://doi.org/10.18488/journal.88.2021.71.1.12" target="_blank" rel="noopener">doi:10.18488/journal.88.2021.71.1.12 ↗</a>
       </div>
       <div class="paper-card">
         <div class="paper-status status-published">Published · 2017</div>
@@ -582,33 +607,43 @@
     </div>
 
     <div class="working-papers">
-      <h3>Manuscript Under Review</h3>
-      <div class="wp-item">
+      <h3>Manuscripts Under Review</h3>
+      <div class="wp-item" style="border-left-color:var(--c1);">
         <div class="wp-icon">◆</div>
-        <div class="wp-title">Impact of Housing Choice Voucher on Crime: A Spatial Econometric Analysis
-          <br><span style="font-size:0.8rem;color:#6B7280;"><em>Applied Spatial Analysis and Policy</em></span></div>
+        <div class="wp-title">Digital Content Creation and Youth Unemployment in Nigeria
+          <span class="wp-meta"><em>SSHO Work, Innovation &amp; Economic Growth</em> (Elsevier) · <span class="wp-badge">Revise and resubmit</span> · with Tirimisiyu F. Oloko &amp; Yusuf I. Abdulkadri</span></div>
       </div>
-
-      <h3 style="margin-top:2rem;">Research in Progress</h3>
       <div class="wp-item" style="border-left-color:var(--c2);">
         <div class="wp-icon">◆</div>
-        <div class="wp-title">Corporate Homeownership and Crime: Evidence from St. Louis County
-          <br><span style="font-size:0.8rem;color:#6B7280;">with Jeremy Groves · Presented at NIU ECONference 2026</span></div>
+        <div class="wp-title">Housing Choice Voucher and Property Crime: A Spatial Econometric Analysis
+          <span class="wp-meta"><em>The American Economist</em> · Earlier version presented at the ASSA 2026 Annual Meeting</span></div>
       </div>
       <div class="wp-item" style="border-left-color:var(--c3);">
         <div class="wp-icon">◆</div>
-        <div class="wp-title">US Policy News and State-level Health Outcomes: Local versus National Policy News
-          <br><span style="font-size:0.8rem;color:#6B7280;">with Afees A. Salisu</span></div>
+        <div class="wp-title">Income Inequality and State Government Debt in the United States: Evidence in Both Directions
+          <span class="wp-meta"><em>The Journal of Economic Inequality</em> · with Muhammad Balogun · <a class="paper-link" href="https://doi.org/10.2139/ssrn.7794178" target="_blank" rel="noopener">Preprint (SSRN) ↗</a></span></div>
       </div>
       <div class="wp-item" style="border-left-color:var(--c4);">
         <div class="wp-icon">◆</div>
-        <div class="wp-title">Heterogeneous Impact of Public Health Expenditure on Health Outcomes in Developing and Emerging Economies
-          <br><span style="font-size:0.8rem;color:#6B7280;">Presented at IEA 2025 Annual Meeting</span></div>
+        <div class="wp-title">Does Public Health Spending Explain Health Gains in Emerging Market and Developing Economies? Evidence from Heterogeneous Panels
+          <span class="wp-meta"><em>Journal of Social and Economic Development</em> · Earlier version presented at the IEA 2025 Annual Meeting · <a class="paper-link" href="https://doi.org/10.2139/ssrn.7837166" target="_blank" rel="noopener">Preprint (SSRN) ↗</a></span></div>
       </div>
+
+      <h3 style="margin-top:2rem;">Research in Progress</h3>
       <div class="wp-item" style="border-left-color:var(--c5);">
         <div class="wp-icon">◆</div>
-        <div class="wp-title">Terrorism and Sectoral Economic Performance in Sub-Saharan Africa: The Role of ICT
-          <br><span style="font-size:0.8rem;color:#6B7280;">with Folorunsho M. Ajide</span></div>
+        <div class="wp-title">Does Corporate Homeownership Affect Crime? Spatial and Event-Study Evidence from St. Louis County
+          <span class="wp-meta">with Jeremy Groves · Earlier version presented at the NIU ECONference 2026</span></div>
+      </div>
+      <div class="wp-item" style="border-left-color:var(--c6);">
+        <div class="wp-icon">◆</div>
+        <div class="wp-title">US Policy News and State-level Health Outcomes: Local versus National Policy News
+          <span class="wp-meta">with Afees A. Salisu</span></div>
+      </div>
+      <div class="wp-item" style="border-left-color:var(--c1);">
+        <div class="wp-icon">◆</div>
+        <div class="wp-title">Impact of Economic Policy Uncertainty on U.S.–Nigeria Trade
+          <span class="wp-meta">with Tirimisiyu F. Oloko · Earlier version presented at the MVEA 2024 Annual Conference</span></div>
       </div>
     </div>
   </div>
@@ -625,6 +660,12 @@
         <div class="tc-inst">Fountain University, Nigeria</div>
         <div class="tc-role">Lecturer</div>
         <div class="tc-period">Oct 2026 – Present</div>
+        <p class="course-level">Master's</p>
+        <ul class="course-list">
+          <li>Econometrics (jointly taught with Tirimisiyu F. Oloko)</li>
+          <li>Public Sector Economics</li>
+        </ul>
+        <p class="course-level">Undergraduate</p>
         <ul class="course-list">
           <li>Introduction to Microeconomics</li>
           <li>Mathematics for Economists</li>
@@ -634,35 +675,38 @@
       </div>
       <div class="teaching-card">
         <div class="tc-inst">Northern Illinois University</div>
-        <div class="tc-role">Teaching Assistant</div>
+        <div class="tc-role">Graduate Teaching Assistant</div>
         <div class="tc-period">Aug 2021 – May 2026 · USA</div>
+        <p class="course-level">Graduate (grading)</p>
+        <ul class="course-list">
+          <li>Microeconomic Analysis II (ECON 760)</li>
+          <li>Economic Statistics and Econometrics (ECON 590)</li>
+        </ul>
+        <p class="course-level">Undergraduate (recitations and grading)</p>
         <ul class="course-list">
           <li>Principles of Microeconomics (ECON 260)</li>
           <li>Intermediate Microeconomics (ECON 360)</li>
           <li>Industrial Economics (ECON 375)</li>
-          <li>Economic Statistics &amp; Econometrics (ECON 590)</li>
         </ul>
       </div>
       <div class="teaching-card">
         <div class="tc-inst">Fountain University, Nigeria</div>
         <div class="tc-role">Assistant Lecturer</div>
-        <div class="tc-period">May 2020 – 2021</div>
+        <div class="tc-period">May 2020 – Oct 2026 · on study leave Aug 2021 – May 2026</div>
         <ul class="course-list">
           <li>Introduction to Microeconomics</li>
           <li>Introductory Econometrics</li>
-          <li>Public Sector Economics</li>
+          <li>Public Sector Economics / Public Policy</li>
         </ul>
       </div>
       <div class="teaching-card">
         <div class="tc-inst">Al-Hijrah College, Nigeria</div>
-        <div class="tc-role">Learning Facilitator</div>
+        <div class="tc-role">Learning Facilitator (Secondary School Teacher)</div>
         <div class="tc-period">2011–2013 &amp; 2015–2020</div>
         <ul class="course-list">
-          <li>Mathematics</li>
-          <li>Economics &amp; Social Studies (2011–2013)</li>
-          <li>Economics &amp; Marketing (2015–2020)</li>
+          <li>Mathematics, Economics &amp; Marketing (2015–2020)</li>
+          <li>Mathematics &amp; Social Studies (2011–2013)</li>
         </ul>
-        <p style="font-size:0.78rem;color:var(--teal);margin-top:0.75rem;">100% pass rate in WAEC/NECO examinations</p>
       </div>
     </div>
 
@@ -717,7 +761,7 @@
 <section id="awards">
   <div class="container">
     <p class="section-label">Recognition</p>
-    <h2>Awards &amp; Scholarships</h2>
+    <h2>Awards &amp; Grants</h2>
     <div style="width:48px;height:2px;background:var(--amber);margin:1.5rem 0 3rem;"></div>
     <div class="awards-grid">
       <div class="award-item">
@@ -745,11 +789,6 @@
         <div class="award-name">Research Mentoring Award</div>
         <div class="award-org">NIU Graduate School</div>
       </div>
-      <div class="award-item">
-        <div class="award-year">2021–2026</div>
-        <div class="award-name">Graduate Teaching Assistantship (Full Scholarship)</div>
-        <div class="award-org">Department of Economics, NIU</div>
-      </div>
     </div>
   </div>
 </section>
@@ -766,27 +805,30 @@
         <div class="service-item"><strong>Referee</strong><span>Scientific African (Elsevier)</span></div>
         <div class="service-item"><strong>Referee</strong><span>Emerging Markets Finance and Trade (Taylor &amp; Francis)</span></div>
         <div class="service-item"><strong>Referee</strong><span>Energy Research Letters (APAEA)</span></div>
-        <div class="service-item"><strong>Certified Peer Reviewer</strong><span>Elsevier Researcher Academy</span></div>
         <div class="service-item"><strong>Discussant</strong><span>ASSA 2026 Annual Meeting (ODE Session)</span></div>
         <div class="service-item"><strong>Undergraduate Research Judge</strong><span>NIU CURE Conference, 2026</span></div>
         <div class="service-item"><strong>Moderator</strong><span>Illinois Economic Association, 2021 Annual Meeting</span></div>
-        <div class="service-item"><strong>Co-Chair, Accreditation Taskforce</strong><span>Fountain University, Nigeria</span></div>
-        <div class="service-item"><strong>Undergraduate Coordinator</strong><span>Department of Economics, Fountain University, Nigeria</span></div>
+        <div class="service-item"><strong>Co-Chair, Accreditation Taskforce</strong><span>Fountain University, Nigeria · 2021</span></div>
+        <div class="service-item"><strong>Undergraduate Coordinator</strong><span>Department of Economics, Fountain University, Nigeria · 2026–Present</span></div>
       </div>
       <div class="service-section">
         <h3>Community Leadership</h3>
+        <div class="service-item">
+          <strong>Founder and Director, Noorul-Hudaa Academy &amp; Foundation, Nigeria</strong>
+          <span>2024–Present · Qur'an memorisation and character education, including free weekend online classes, and welfare support for needy families</span>
+        </div>
         <div class="service-item">
           <strong>Imam, Islamic Center of DeKalb, Illinois</strong>
           <span>2021–2026 · Community leadership, public lectures, and coordination of youth educational programmes in partnership with local nonprofits</span>
         </div>
         <div class="service-item">
           <strong>Member, Presidential Commission on Interfaith Affairs</strong>
-          <span>Northern Illinois University · 2025–2026 · Contributing to university-wide dialogue, inclusion, and community partnership initiatives</span>
+          <span>Northern Illinois University · 2025–2026 · Contributed to university-wide dialogue, inclusion, and community partnership initiatives</span>
         </div>
         <h3 style="margin-top:2rem;">Professional Affiliations</h3>
-        <div class="service-item"><strong>American Economic Association</strong><span>2022–Present</span></div>
+        <div class="service-item"><strong>American Economic Association</strong><span>2022–2026</span></div>
         <div class="service-item"><strong>Omicron Delta Epsilon</strong><span>2022–Present · Economics Honour Society</span></div>
-        <div class="service-item"><strong>Illinois Economic Association</strong><span>2025–Present</span></div>
+        <div class="service-item"><strong>Illinois Economic Association</strong><span>2025–2026</span></div>
         <div class="service-item"><strong>African Finance and Economics Association</strong><span>2026</span></div>
       </div>
     </div>
